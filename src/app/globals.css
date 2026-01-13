@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+/* Swiper navigation color */
+.custom-swiper-nav {
+  --swiper-navigation-color: #000000; 
+  --swiper-navigation-size: 16px;
+  padding: 2px;
+}
+
+/* Rounded navigation buttons */
+.swiper-button-prev,
+.swiper-button-next {
+  background: rgba(255, 255, 255, 0.9);
+  width: 60px;
+  height: 60px;
+  border-radius: 9999px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.swiper-button-prev:hover,
+.swiper-button-next:hover {
+  background: #000;
+  color: #fff;
+}
+
+/* Arrow size */
+.swiper-button-prev::after,
+.swiper-button-next::after {
+  font-size: 16px;
+  font-weight: bold;
+}
